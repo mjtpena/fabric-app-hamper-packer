@@ -1,0 +1,63 @@
+1
+00:00:03,205 --> 00:00:07,744
+Packing 120 client hampers sounds easy until nine items fit on
+
+2
+00:00:07,744 --> 00:00:11,625
+a spreadsheet and only five fit in the wicker basket.
+
+3
+00:00:12,598 --> 00:00:16,548
+Hamper Packer draws every tin, jar, box, and bottle
+
+4
+00:00:16,548 --> 00:00:20,498
+at its true millimetre footprint inside the basket.
+
+5
+00:00:21,303 --> 00:00:24,985
+Items that overflow sit on the counter in amber
+
+6
+00:00:24,985 --> 00:00:30,233
+with exact millimetre overhang, while restricted items are hatched.
+
+7
+00:00:31,036 --> 00:00:34,717
+Switch to the Restriction lens to see which items
+
+8
+00:00:34,717 --> 00:00:40,126
+conflict with Singapore’s no-alcohol or Kuala Lumpur’s halal-only rules.
+
+9
+00:00:40,928 --> 00:00:46,718
+Today surfaces budget overruns, counter overflow, late lead times, and restriction flags.
+
+10
+00:00:47,530 --> 00:00:51,023
+On the Swap shelf, Hamper Packer proposes the
+
+11
+00:00:51,023 --> 00:00:54,981
+cheapest compliant substitute in the same category.
+
+12
+00:00:55,794 --> 00:00:59,505
+One click swaps Barossa Valley Shiraz for Sparkling Jasmine
+
+13
+00:00:59,505 --> 00:01:02,964
+Tea, clearing the alcohol restriction and saving money.
+
+14
+00:01:03,778 --> 00:01:08,082
+The Costing slip applies 100-unit supplier price breaks,
+
+15
+00:01:08,082 --> 00:01:11,848
+checks MOQs, and calculates courier weight tiers.
+
+16
+00:01:12,654 --> 00:01:18,474
+Built on Microsoft Fabric Apps — real dimensions, real compliance, zero last-minute surprises.
